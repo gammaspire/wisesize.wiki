@@ -47,7 +47,7 @@ mkdir $Src/cigale
 
 * To add in a streamlined way that does not involve hopping between directories,
 
-`pcigale-filters add myfilter.dat.`
+`pcigale-filters add myfilter.dat`
 
 ### 5. Initialize setup
 * `cd` to the source directory
@@ -84,11 +84,15 @@ mkdir $Src/cigale
 * November 11, 2024 --> received cigale_pdf.diff patch from authors of CIGALE, which will allow me to output a reasonable number of probabilities (100) for every indicated SED property in the pcigale.ini file. I have saved this file to my Desktop. 
 * To apply the patch, navigate to the root directory (in this case, $Src/cigale), then run
 
-`patch -p1 < $cigale_pdf.diff`
+```
+patch -p1 < $cigale_pdf.diff
+```
 
 *If I want to reverse it at any point,
 
-`patch -p1 -R < $cigale_pdf.diff`
+```
+patch -p1 -R < $cigale_pdf.diff
+```
 
 * To save the probability distribution function .fits files, set save_chi2 = 'properties' in the pcigale.ini file.
 * **IMPORTANT: MUST SET CORES=1 WHEN RUNNING THE PATCH (i.e., when save_chi2 != None). Otherwise, the PDF.fits files will overwrite!**
@@ -104,7 +108,9 @@ mkdir $Src/cigale
 
 ### 2. Run CIGALE on all galaxies
 
-`conda activate cigale`
+```
+conda activate cigale
+```
 
 `python $/run_cigale_NS.py -params $/params.txt`
 
