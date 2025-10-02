@@ -1,1 +1,3 @@
-Welcome to the wisesize wiki!
+WISESize Wiki! Hooray!
+
+Page One -- CIGALE.
