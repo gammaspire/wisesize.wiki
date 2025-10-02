@@ -60,6 +60,7 @@ mkdir $Src/cigale
   * `conda activate cigale`
 * To check the available filters,
   * `pcigale-filters list`
+
 *In the working directory of choice, generate the only file needed to be edited/updated before running CIGALE:
   * `pcigale init`
   * The output will be an empty file called **pcigale.ini**
