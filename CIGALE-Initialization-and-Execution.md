@@ -116,3 +116,13 @@ conda activate cigale
 `python $/run_cigale_NS.py -params $/params.txt`
 
 * This may take a significant amount of time, depending upon the number of fluxes and module parameters options in `cigale_setup.py.` The default set yields on the order of a few million models against which the flux data are fitted. If fewer or more parameter ranges are desired, you can directly edit the `cigale_setup.py` source code accordingly.
+
+* Running this function will:
+    * Create, if it does not already exist, the directory where CIGALE output will be housed
+        * the directory path is "destination" in the params.txt file
+    * Write the pcigale.ini and pcigale.ini.spec files according to what is indicated in params.txt
+    * If marked True (1) in params.txt, convert the flux values in the indicated photometry catalog from nanomaggies to mJy
+        * The data in the catalog are NOT overwritten
+    * Edit pcigale.ini to contain a slew of parameter values for the params.txt modules
+    * Write galaxy_data.txt file with OBJID, redshift, flux, flux_err "columns"
+    * Run CIGALE according to your configurations and send output to "destination" path in params.txt!
