@@ -37,10 +37,10 @@ wisesize = create_OBJIDs(wisesize)
 - flag columns are named 'RAflag' and 'DECflag'
 - WISESize galaxies within RA&DEC constraints: 47.24% (22,568/47,622)
 
-## 5. Create 12 $\mu$m SNR flag columns
+## 5. Create 12 $\mu m$ SNR flag columns
 - Will be measuring SNR for two aperture sizes from the ELLIPSEPHOT catalog: AP01 (1.0 x SMA_MOMENT) and AP03 (1.5 x SMA_MOMENT)
-    - 'FLUX_AP01_W3'/'FLUX_AP03_W3' and 'FLUX_AP03_W3'/'FLUX_ERR_AP03_W3'
+    - `FLUX_AP01_W3` / `FLUX_AP03_W3` and `FLUX_AP03_W3` / `FLUX_ERR_AP03_W3`
 - I use an SNR_W3 > 10. threshold!
-- WISESize galaxies within RA&DEC constraints with SNR_W3 > 10. in AP01 (11,569 galaxies) **or** AP03 (10,818 galaxies): 51.54% (11,608,22,658)
+- WISESize galaxies within RA&DEC constraints with SNR_W3 > 10. in AP01 (11,569 galaxies) **or** AP03 (10,818 galaxies): 51.54% (11,608/22,658)
 
 
