@@ -36,6 +36,7 @@
     - convert JM's SGA2025 *maskbits.fits file to r-band and WISE masks
     - generate galsFOV.txt file comprising objects in primary galaxy's field-of-view
 - Usage:
+    - `conda activate wisesize`
     - run from root directory
     - IN SERIES:
         - navigate to `$/github/mucho-galfit/utils` directory and run `python setup_galfit_ws.py`
