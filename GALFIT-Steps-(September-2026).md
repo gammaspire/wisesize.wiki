@@ -43,8 +43,8 @@
     - IN PARALLEL: 
         - navigate to `$/github/mucho-galfit/utils` and run `python getprimarydirs.py`
             - this will create PrimaryDirs.txt, which the next line requires to create and reference OBJIDs
-        - navigate to `$/github/mucho-galfit/parallel` and run `parallel --eta python run1directory.py {} :::: /mnt/astrophysics/wisesize/destination_dir/PrimaryDirs.txt`
-        - replace `destination_dir` with your output destination directory, as specified in `paramfile.txt`
+        - navigate to `$/github/mucho-galfit/parallel` and run `parallel --eta python run1directory.py {} :::: /mnt/astrophysics/wisesize/main_dir/PrimaryDirs.txt`
+        - replace `main_dir` with your output destination directory, as specified in `paramfile.txt`
 - Output:
     - subdirectory for each galaxy, named according to the OBJID
     - in each subdirectory,
