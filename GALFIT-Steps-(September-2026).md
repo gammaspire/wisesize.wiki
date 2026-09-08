@@ -17,7 +17,7 @@
 - WHAT TO EDIT:
     - `path_to_images` (currently `galfit_20260908`)
     - `main_catalog` and `phot_catalog`
-    - `data_root_dir` (currently )
+    - `data_root_dir` (currently `/mnt/astro/sga2025/data/`)
 
 ## 0B. Move relevant files to **draco**
 - From the parent catalog .ipynb, I have the phot and parent tables saved locally:
