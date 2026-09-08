@@ -27,7 +27,7 @@
     - `rsync $/Desktop/wisesize/wisesize_*fits draco:/mnt/astrophysics/wisesize/`
 
 ## 1. Set up directory landscape with [setup_galfit_ws.py](https://github.com/rfinn/mucho-galfit/blob/wisesize/utils/setup_galfit_ws.py)
-- For every galaxy:
+- For every galaxy, this script will:
     - create a subdirectory (OBJID00000 - OBJIDxxxxx), placed in `main_dir + path_to_images`
     - unpack fits images for each wavelength (grz, W1-W4)
     - move these and their INVAR and PSF files to the galaxy's subdirectory
